@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddButton.Content" xml:space="preserve">
+    <value>Hinzufügen</value>
+  </data>
+  <data name="ApplicationName" xml:space="preserve">
+    <value>CryptoForest App</value>
+  </data>
+  <data name="CancelButton.Content" xml:space="preserve">
+    <value>Abbrechen</value>
+  </data>
+  <data name="CreateButton.Content" xml:space="preserve">
+    <value>Erstellen</value>
+  </data>
+  <data name="HistoryTextBlock.Text" xml:space="preserve">
+    <value>Verlauf</value>
+  </data>
+  <data name="OpenButton.Content" xml:space="preserve">
+    <value>Öffnen</value>
+  </data>
+  <data name="OpenTextBlock.Text" xml:space="preserve">
+    <value>Öffnen</value>
+  </data>
+  <data name="ConfigurationFileTextBox.Header" xml:space="preserve">
+    <value>Konfigurationsdatei</value>
+  </data>
+  <data name="SelectButton.Content" xml:space="preserve">
+    <value>Auswählen</value>
+  </data>
+  <data name="PasswordTextBox.Header" xml:space="preserve">
+    <value>Passwort</value>
+  </data>
+  <data name="BackButton.Content" xml:space="preserve">
+    <value>Zurück</value>
+  </data>
+  <data name="CreateDialog.Title" xml:space="preserve">
+    <value>CryptoForest erstellen</value>
+  </data>
+  <data name="CreateDialog.Content" xml:space="preserve">
+    <value>Dieser Ordner ist nicht leer. Sind Sie sicher, dass Sie hier einen CryptoForest erstellen wollen?</value>
+  </data>
+  <data name="CreateDialog.CreateButton" xml:space="preserve">
+    <value>Erstellen</value>
+  </data>
+  <data name="CreateDialog.CancelButton" xml:space="preserve">
+    <value>Abbrechen</value>
+  </data>
+  <data name="SearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>Nach Namen suchen...</value>
+  </data>
+  <data name="ResetButton.Content" xml:space="preserve">
+    <value>Zurücksetzen</value>
+  </data>
+  <data name="DecryptButton.Content" xml:space="preserve">
+    <value>Entschlüsseln</value>
+  </data>
+  <data name="DeleteButton.Content" xml:space="preserve">
+    <value>Löschen</value>
+  </data>
+  <data name="MoveButton.Content" xml:space="preserve">
+    <value>Verschieben</value>
+  </data>
+  <data name="AddLevelButton.Content" xml:space="preserve">
+    <value>Ebene Hinzufügen</value>
+  </data>
+  <data name="ExportButton.Content" xml:space="preserve">
+    <value>Exportieren</value>
+  </data>
+  <data name="MoveDialog.Title" xml:space="preserve">
+    <value>Daten verschieben</value>
+  </data>
+  <data name="MoveDialog.PrimaryButtonText" xml:space="preserve">
+    <value>Verschieben</value>
+  </data>
+  <data name="MoveDialog.SecondaryButtonText" xml:space="preserve">
+    <value>Abbrechen</value>
+  </data>
+  <data name="NewLevelComboBox.Header" xml:space="preserve">
+    <value>Neue Ebene</value>
+  </data>
+  <data name="BaseLevel" xml:space="preserve">
+    <value>Basis Ebene</value>
+  </data>
+  <data name="OpenFailureDialog.Title" xml:space="preserve">
+    <value>Öffnen fehlgeschlagen</value>
+  </data>
+  <data name="OpenFailureDialog.Content" xml:space="preserve">
+    <value>Der CryptoForest konnte nicht geöffnet werden. Entweder war das Passwort falsch oder die Datei ist ungültig oder korrupt.</value>
+  </data>
+  <data name="DataNameTextBox.Header" xml:space="preserve">
+    <value>Datenname</value>
+  </data>
+  <data name="LevelComboBox.Header" xml:space="preserve">
+    <value>Ebene</value>
+  </data>
+  <data name="DataTextBox.Header" xml:space="preserve">
+    <value>Daten</value>
+  </data>
+  <data name="DataTextBlock.Text" xml:space="preserve">
+    <value>Daten</value>
+  </data>
+  <data name="FilesRadioButton.Content" xml:space="preserve">
+    <value>Datei(en)</value>
+  </data>
+  <data name="DirectoryRadioButton.Content" xml:space="preserve">
+    <value>Ordner</value>
+  </data>
+  <data name="TextRadioButton.Content" xml:space="preserve">
+    <value>Text</value>
+  </data>
+  <data name="EncryptFailureDialog.Title" xml:space="preserve">
+    <value>Verschlüsseln fehlgeschlagen</value>
+  </data>
+  <data name="EncryptFailureDialog.Content" xml:space="preserve">
+    <value>Das Verschlüsseln der Daten ist fehlgeschlagen.</value>
+  </data>
+  <data name="NoFilesSelectedDialog.Title" xml:space="preserve">
+    <value>Keine Datei(en) ausgewählt</value>
+  </data>
+  <data name="NoFilesSelectedDialog.Content" xml:space="preserve">
+    <value>Bitte wählen Sie mindestens eine Datei zum verschlüsseln aus.</value>
+  </data>
+  <data name="NoDirectorySelectedDialog.Title" xml:space="preserve">
+    <value>Keinen Ordner ausgewählt</value>
+  </data>
+  <data name="NoDirectorySelectedDialog.Content" xml:space="preserve">
+    <value>Bitte wählen Sie einen Ordner zum verschlüsseln aus.</value>
+  </data>
+  <data name="NoTextDataDialog.Title" xml:space="preserve">
+    <value>Keine Text daten</value>
+  </data>
+  <data name="NoTextDataDialog.Content" xml:space="preserve">
+    <value>Bitte geben Sie einen Text zum verschlüsseln ein.</value>
+  </data>
+  <data name="NoDataNameDialog.Title" xml:space="preserve">
+    <value>Keinen Datennamen</value>
+  </data>
+  <data name="NoDataNameDialog.Content" xml:space="preserve">
+    <value>Bitte geben Sie einen Datennamen ein.</value>
+  </data>
+  <data name="ItemAlreadyExistsDialog.Title" xml:space="preserve">
+    <value>Eintrag existiert bereits</value>
+  </data>
+  <data name="ItemAlreadyExistsDialog.Content" xml:space="preserve">
+    <value>Ein Eintrag mit diesem Datennamen existiert bereits. Bitte wählen Sie einen anderen.</value>
+  </data>
+  <data name="Ok" xml:space="preserve">
+    <value>Ok</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Ja</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>Nein</value>
+  </data>
+  <data name="DeleteConfirmationDialog.Title" xml:space="preserve">
+    <value>Sind Sie sicher?</value>
+  </data>
+  <data name="DeleteConfirmationDialog.Content" xml:space="preserve">
+    <value>Wollen Sie diese Daten wirklich löschen?</value>
+  </data>
+  <data name="DeleteFailureDialog.Title" xml:space="preserve">
+    <value>Löschen fehlgeschlagen</value>
+  </data>
+  <data name="DeleteFailureDialog.Content" xml:space="preserve">
+    <value>Das Löschen ist fehlgeschlagen. Stellen Sie sicher, dass Sie Zugriff auf die Dateien und Ordner haben.</value>
+  </data>
+  <data name="MoveFailureDialog.Title" xml:space="preserve">
+    <value>Daten verschieben fehlgeschlagen</value>
+  </data>
+  <data name="MoveFailureDialog.Content" xml:space="preserve">
+    <value>Das Verschieben der Daten ist fehlgeschlagen.</value>
+  </data>
+  <data name="LevelNameTextBox.Header" xml:space="preserve">
+    <value>Ebenen Name</value>
+  </data>
+  <data name="NoLevelNameDialog.Title" xml:space="preserve">
+    <value>Keinen Ebenennamen</value>
+  </data>
+  <data name="NoLevelNameDialog.Content" xml:space="preserve">
+    <value>Bitte geben Sie einen Ebenennamen ein.</value>
+  </data>
+  <data name="ParentLevelComboBox.Header" xml:space="preserve">
+    <value>Obere Ebene</value>
+  </data>
+  <data name="AddLevelFalureDialog.Title" xml:space="preserve">
+    <value>Erstellen der Ebene fehlgeschlagen</value>
+  </data>
+  <data name="AddLevelFalureDialog.Content" xml:space="preserve">
+    <value>Die neue Ebene konnte nicht erstellt werden.</value>
+  </data>
+  <data name="DeleteLevelConfirmationDialog.Title" xml:space="preserve">
+    <value>Sind Sie sicher?</value>
+  </data>
+  <data name="DeleteLevelConfirmationDialog.Content" xml:space="preserve">
+    <value>Diese Ebene enthält noch Daten oder Ebenen, die auch gelöscht werden. Wollen Sie diese Ebene wirklich löschen?</value>
+  </data>
+  <data name="LevelAlreadyExistsDialog.Title" xml:space="preserve">
+    <value>Ebene existiert bereits</value>
+  </data>
+  <data name="LevelAlreadyExistsDialog.Content" xml:space="preserve">
+    <value>Eine Ebene mit diesem Ebenen Namen existiert bereits. Bitte wählen Sie einen anderen.</value>
+  </data>
+  <data name="NewLevelAlreadyHasItemDialog.Title" xml:space="preserve">
+    <value>Neue Ebene hat bereits einen Eintrag</value>
+  </data>
+  <data name="NewLevelAlreadyHasItemDialog.Content" xml:space="preserve">
+    <value>Die neue Ebene enthält bereits einen Eintrag mit dem selben Namen.</value>
+  </data>
+  <data name="DecryptionFailureDialog.Title" xml:space="preserve">
+    <value>Entschlüsseln fehlgeschlagen</value>
+  </data>
+  <data name="DecryptionFailureDialog.Content" xml:space="preserve">
+    <value>Das Entschlüsseln der Daten ist fehlgeschlagen.</value>
+  </data>
+  <data name="DecryptedTextBlock.Text" xml:space="preserve">
+    <value>Die Daten wurden erfolgreich entschlüsselt</value>
+  </data>
+  <data name="DecryptedDialog.PrimaryButtonText" xml:space="preserve">
+    <value>Ok</value>
+  </data>
+  <data name="DecryptedDialog.Title" xml:space="preserve">
+    <value>Erfolgreich entschlüsselt</value>
+  </data>
+  <data name="SearchButton.Content" xml:space="preserve">
+    <value>Suchen</value>
+  </data>
+  <data name="NotExportedDialog.Content" xml:space="preserve">
+    <value>Einige Änderungen an der Ebenen Struktur wurden noch nicht exportiert. Daten könnten verloren gehen.
+
+Wollen Sie wirklich CrypotForest beenden?</value>
+  </data>
+  <data name="NotExportedDialog.Title" xml:space="preserve">
+    <value>Nicht exportierte Änderungen</value>
+  </data>
+  <data name="NoLevelsSelectedDialog.Title" xml:space="preserve">
+    <value>Keine Ebenen ausgewählt</value>
+  </data>
+  <data name="NoLevelsSelectedDialog.Content" xml:space="preserve">
+    <value>Bitte wählen Sie mindestens eine Ebene zum exportieren aus.</value>
+  </data>
+  <data name="ExportFailureDialog.Title" xml:space="preserve">
+    <value>Ebenen Konfiguration konnten nicht exportiert werden</value>
+  </data>
+  <data name="ExportFailureDialog.Content" xml:space="preserve">
+    <value>Das exportieren der Ebenen Konfiguration ist fehlgeschlagen. Bitte stellen Sie sicher, dass Sie Schreibrechte auf den ausgewählten Ort haben.</value>
+  </data>
+  <data name="CreationFailureDialog.Title" xml:space="preserve">
+    <value>CryptoForest erstellen fehlgeschlagen</value>
+  </data>
+  <data name="CreationFailureDialog.Content" xml:space="preserve">
+    <value>Das Erstellen des CryptoForests ist fehlgeschlagen. Bitte stellen Sie sicher, dass Sie Zugriff auf den ausgewählten Ordner haben.</value>
+  </data>
+</root>
